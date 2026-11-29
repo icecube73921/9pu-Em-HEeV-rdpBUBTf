@@ -46,3 +46,4 @@ Serbia = صربستان
 جيش = ارتش
 Saudi Arabia = عربستان سعودی
 IDF = ارتش دفاعی اسرائیل
+Missile launch = پرتاب موشک
