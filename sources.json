@@ -1,11 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2126945122956836963",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2126954402024153573",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2126635490925318386",
-      "https://twitter.com/IranIntlbrk/status/2126639049272353140",
-      "https://twitter.com/IranIntlbrk/status/2126642988596236472",
       "https://twitter.com/IranIntlbrk/status/2126643511378546735",
       "https://twitter.com/IranIntlbrk/status/2126644594805010834",
       "https://twitter.com/IranIntlbrk/status/2126648870868492618",
@@ -102,7 +99,10 @@
       "https://twitter.com/IranIntlbrk/status/2126943379254616547",
       "https://twitter.com/IranIntlbrk/status/2126943552349389252",
       "https://twitter.com/IranIntlbrk/status/2126944589265477790",
-      "https://twitter.com/IranIntlbrk/status/2126945122956836963"
+      "https://twitter.com/IranIntlbrk/status/2126945122956836963",
+      "https://twitter.com/IranIntlbrk/status/2126952793080795646",
+      "https://twitter.com/IranIntlbrk/status/2126954151154229445",
+      "https://twitter.com/IranIntlbrk/status/2126954402024153573"
     ]
   },
   "CNN": {
@@ -213,9 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2126941843699175661",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2126954086792831048",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2126403896126140706",
       "https://twitter.com/SkyNewsArabia_B/status/2126413188346552324",
       "https://twitter.com/SkyNewsArabia_B/status/2126413972387868955",
       "https://twitter.com/SkyNewsArabia_B/status/2126438356229980264",
@@ -314,7 +313,8 @@
       "https://twitter.com/SkyNewsArabia_B/status/2126831202963484739",
       "https://twitter.com/SkyNewsArabia_B/status/2126866141205426605",
       "https://twitter.com/SkyNewsArabia_B/status/2126917563993174468",
-      "https://twitter.com/SkyNewsArabia_B/status/2126941843699175661"
+      "https://twitter.com/SkyNewsArabia_B/status/2126941843699175661",
+      "https://twitter.com/SkyNewsArabia_B/status/2126954086792831048"
     ]
   },
   "Shin": {
@@ -764,9 +764,8 @@
   },
   "Channel 14": {
     "username": "c14english",
-    "last_guid": "https://twitter.com/c14english/status/2126809294246941119",
+    "last_guid": "https://twitter.com/c14english/status/2126952188308078805",
     "seen": [
-      "https://twitter.com/c14english/status/2124766382742974769",
       "https://twitter.com/c14english/status/2124775954333466823",
       "https://twitter.com/c14english/status/2124801575004647449",
       "https://twitter.com/c14english/status/2124806189641093381",
@@ -865,7 +864,8 @@
       "https://twitter.com/c14english/status/2126791418181980568",
       "https://twitter.com/c14english/status/2126794020185588087",
       "https://twitter.com/c14english/status/2126799793494098045",
-      "https://twitter.com/c14english/status/2126809294246941119"
+      "https://twitter.com/c14english/status/2126809294246941119",
+      "https://twitter.com/c14english/status/2126952188308078805"
     ]
   },
   "MiddleEast24": {
@@ -1375,7 +1375,7 @@
   },
   "i24NEWS": {
     "username": "i24NEWS_EN",
-    "last_guid": "https://twitter.com/i24NEWS_EN/status/2126934987043692963",
+    "last_guid": "https://twitter.com/i24NEWS_EN/status/2126952289340387741",
     "seen": [
       "https://twitter.com/i24NEWS_EN/status/2126750429971108221",
       "https://twitter.com/i24NEWS_EN/status/2126738046490157265",
@@ -1403,7 +1403,8 @@
       "https://twitter.com/i24NEWS_EN/status/2126896323064439141",
       "https://twitter.com/i24NEWS_EN/status/2126901890768154651",
       "https://twitter.com/i24NEWS_EN/status/2126919207476699621",
-      "https://twitter.com/i24NEWS_EN/status/2126934987043692963"
+      "https://twitter.com/i24NEWS_EN/status/2126934987043692963",
+      "https://twitter.com/i24NEWS_EN/status/2126952289340387741"
     ]
   },
   "Clash Report": {
