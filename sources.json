@@ -425,9 +425,8 @@
   },
   "Reuters": {
     "username": "ReutersPolitics",
-    "last_guid": "https://twitter.com/ReutersPolitics/status/2127545816592093512",
+    "last_guid": "https://twitter.com/ReutersPolitics/status/2127548295044124777",
     "seen": [
-      "https://twitter.com/ReutersPolitics/status/2120962492050362697",
       "https://twitter.com/ReutersPolitics/status/2120964901933809894",
       "https://twitter.com/ReutersPolitics/status/2121010211712385405",
       "https://twitter.com/ReutersPolitics/status/2121022838320636064",
@@ -526,7 +525,8 @@
       "https://twitter.com/ReutersPolitics/status/2127427516910522720",
       "https://twitter.com/ReutersPolitics/status/2127485469059432926",
       "https://twitter.com/ReutersPolitics/status/2127500549993930809",
-      "https://twitter.com/ReutersPolitics/status/2127545816592093512"
+      "https://twitter.com/ReutersPolitics/status/2127545816592093512",
+      "https://twitter.com/ReutersPolitics/status/2127548295044124777"
     ]
   },
   "NetBlocks": {
@@ -1390,11 +1390,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2127545272511111522",
+    "last_guid": "https://twitter.com/clashreport/status/2127548452435382778",
     "seen": [
-      "https://twitter.com/clashreport/status/2127288330798686233",
-      "https://twitter.com/clashreport/status/2127289897115341285",
-      "https://twitter.com/clashreport/status/2127291860993331673",
       "https://twitter.com/clashreport/status/2127293108421579180",
       "https://twitter.com/clashreport/status/2127293841669488912",
       "https://twitter.com/clashreport/status/2127295188221489249",
@@ -1491,7 +1488,10 @@
       "https://twitter.com/clashreport/status/2127543897094082589",
       "https://twitter.com/clashreport/status/2127544361328198063",
       "https://twitter.com/clashreport/status/2127544583298891794",
-      "https://twitter.com/clashreport/status/2127545272511111522"
+      "https://twitter.com/clashreport/status/2127545272511111522",
+      "https://twitter.com/clashreport/status/2127547195779948750",
+      "https://twitter.com/clashreport/status/2127547569182015672",
+      "https://twitter.com/clashreport/status/2127548452435382778"
     ]
   }
 }
