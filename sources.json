@@ -1,10 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2127494969791250807",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2127499488088457413",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2127343103728390285",
-      "https://twitter.com/IranIntlbrk/status/2127345684848193975",
       "https://twitter.com/IranIntlbrk/status/2127346800743067981",
       "https://twitter.com/IranIntlbrk/status/2127347360271405562",
       "https://twitter.com/IranIntlbrk/status/2127349074013864075",
@@ -102,7 +100,9 @@
       "https://twitter.com/IranIntlbrk/status/2127491956037321166",
       "https://twitter.com/IranIntlbrk/status/2127492187609084108",
       "https://twitter.com/IranIntlbrk/status/2127494622473773342",
-      "https://twitter.com/IranIntlbrk/status/2127494969791250807"
+      "https://twitter.com/IranIntlbrk/status/2127494969791250807",
+      "https://twitter.com/IranIntlbrk/status/2127498311808557530",
+      "https://twitter.com/IranIntlbrk/status/2127499488088457413"
     ]
   },
   "CNN": {
@@ -425,9 +425,8 @@
   },
   "Reuters": {
     "username": "ReutersPolitics",
-    "last_guid": "https://twitter.com/ReutersPolitics/status/2127485469059432926",
+    "last_guid": "https://twitter.com/ReutersPolitics/status/2127500549993930809",
     "seen": [
-      "https://twitter.com/ReutersPolitics/status/2120947395299024960",
       "https://twitter.com/ReutersPolitics/status/2120949838296526904",
       "https://twitter.com/ReutersPolitics/status/2120962492050362697",
       "https://twitter.com/ReutersPolitics/status/2120964901933809894",
@@ -526,7 +525,8 @@
       "https://twitter.com/ReutersPolitics/status/2126503956574531991",
       "https://twitter.com/ReutersPolitics/status/2126639830800990283",
       "https://twitter.com/ReutersPolitics/status/2127427516910522720",
-      "https://twitter.com/ReutersPolitics/status/2127485469059432926"
+      "https://twitter.com/ReutersPolitics/status/2127485469059432926",
+      "https://twitter.com/ReutersPolitics/status/2127500549993930809"
     ]
   },
   "NetBlocks": {
@@ -665,9 +665,8 @@
   },
   "Open Source Intel": {
     "username": "Osint613",
-    "last_guid": "https://twitter.com/Osint613/status/2127495995462467964",
+    "last_guid": "https://twitter.com/Osint613/status/2127498840102043844",
     "seen": [
-      "https://twitter.com/Osint613/status/2127096138876817691",
       "https://twitter.com/Osint613/status/2127098984544223611",
       "https://twitter.com/Osint613/status/2127113624875393290",
       "https://twitter.com/Osint613/status/2127115513876881615",
@@ -766,14 +765,14 @@
       "https://twitter.com/Osint613/status/2127485685359595597",
       "https://twitter.com/Osint613/status/2127486818597650547",
       "https://twitter.com/Osint613/status/2127491213980848570",
-      "https://twitter.com/Osint613/status/2127495995462467964"
+      "https://twitter.com/Osint613/status/2127495995462467964",
+      "https://twitter.com/Osint613/status/2127498840102043844"
     ]
   },
   "Channel 14": {
     "username": "c14english",
-    "last_guid": "https://twitter.com/c14english/status/2127484118816473207",
+    "last_guid": "https://twitter.com/c14english/status/2127500848179679498",
     "seen": [
-      "https://twitter.com/c14english/status/2125555971611320477",
       "https://twitter.com/c14english/status/2125563214943687059",
       "https://twitter.com/c14english/status/2125568433349898419",
       "https://twitter.com/c14english/status/2125577788359098841",
@@ -872,7 +871,8 @@
       "https://twitter.com/c14english/status/2127462858611109938",
       "https://twitter.com/c14english/status/2127473615365136556",
       "https://twitter.com/c14english/status/2127479564037152930",
-      "https://twitter.com/c14english/status/2127484118816473207"
+      "https://twitter.com/c14english/status/2127484118816473207",
+      "https://twitter.com/c14english/status/2127500848179679498"
     ]
   },
   "MiddleEast24": {
@@ -1031,9 +1031,8 @@
   },
   "FOX": {
     "username": "FoxNewsPolitics",
-    "last_guid": "https://twitter.com/foxnewspolitics/status/2127490688224997769",
+    "last_guid": "https://twitter.com/foxnewspolitics/status/2127500245441622284",
     "seen": [
-      "https://twitter.com/foxnewspolitics/status/2123800325492797782",
       "https://twitter.com/foxnewspolitics/status/2123802338620264559",
       "https://twitter.com/foxnewspolitics/status/2123805610412212705",
       "https://twitter.com/foxnewspolitics/status/2123811152149000273",
@@ -1132,7 +1131,8 @@
       "https://twitter.com/foxnewspolitics/status/2127440101122965704",
       "https://twitter.com/foxnewspolitics/status/2127472819244241246",
       "https://twitter.com/foxnewspolitics/status/2127476848833843669",
-      "https://twitter.com/foxnewspolitics/status/2127490688224997769"
+      "https://twitter.com/foxnewspolitics/status/2127490688224997769",
+      "https://twitter.com/foxnewspolitics/status/2127500245441622284"
     ]
   },
   "The New York Times": {
