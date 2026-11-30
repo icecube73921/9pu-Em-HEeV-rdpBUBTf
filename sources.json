@@ -566,7 +566,7 @@
   },
   "France24": {
     "username": "BreakingF24_ar",
-    "last_guid": "https://twitter.com/BreakingF24_ar/status/2127162080918991108",
+    "last_guid": "https://twitter.com/BreakingF24_ar/status/2127295091148775645",
     "seen": [
       "https://twitter.com/BreakingF24_ar/status/2117541980242587747",
       "https://twitter.com/BreakingF24_ar/status/2116538609146732581",
@@ -624,7 +624,8 @@
       "https://twitter.com/BreakingF24_ar/status/2126956561226424821",
       "https://twitter.com/BreakingF24_ar/status/2126995530173821014",
       "https://twitter.com/BreakingF24_ar/status/2127025470147629521",
-      "https://twitter.com/BreakingF24_ar/status/2127162080918991108"
+      "https://twitter.com/BreakingF24_ar/status/2127162080918991108",
+      "https://twitter.com/BreakingF24_ar/status/2127295091148775645"
     ]
   },
   "GlobalQuake": {
@@ -662,10 +663,8 @@
   },
   "Open Source Intel": {
     "username": "Osint613",
-    "last_guid": "https://twitter.com/Osint613/status/2127291865850339375",
+    "last_guid": "https://twitter.com/Osint613/status/2127295076812411309",
     "seen": [
-      "https://twitter.com/Osint613/status/2126741712005435745",
-      "https://twitter.com/Osint613/status/2126743469917942120",
       "https://twitter.com/Osint613/status/2126743632593973487",
       "https://twitter.com/Osint613/status/2126746689692475485",
       "https://twitter.com/Osint613/status/2126747111471423668",
@@ -763,7 +762,9 @@
       "https://twitter.com/Osint613/status/2127287698670952877",
       "https://twitter.com/Osint613/status/2127290611887714801",
       "https://twitter.com/Osint613/status/2127291535892820388",
-      "https://twitter.com/Osint613/status/2127291865850339375"
+      "https://twitter.com/Osint613/status/2127291865850339375",
+      "https://twitter.com/Osint613/status/2127294397628682722",
+      "https://twitter.com/Osint613/status/2127295076812411309"
     ]
   },
   "Channel 14": {
@@ -874,9 +875,8 @@
   },
   "MiddleEast24": {
     "username": "MiddleEast_24",
-    "last_guid": "https://twitter.com/MiddleEast_24/status/2127281722647781567",
+    "last_guid": "https://twitter.com/MiddleEast_24/status/2127296822217433524",
     "seen": [
-      "https://twitter.com/MiddleEast_24/status/2125653179303973095",
       "https://twitter.com/MiddleEast_24/status/2125657085606301735",
       "https://twitter.com/MiddleEast_24/status/2125659946293641521",
       "https://twitter.com/MiddleEast_24/status/2125662187473571931",
@@ -975,7 +975,8 @@
       "https://twitter.com/MiddleEast_24/status/2127206225574072620",
       "https://twitter.com/MiddleEast_24/status/2127236424785338786",
       "https://twitter.com/MiddleEast_24/status/2127266622876577800",
-      "https://twitter.com/MiddleEast_24/status/2127281722647781567"
+      "https://twitter.com/MiddleEast_24/status/2127281722647781567",
+      "https://twitter.com/MiddleEast_24/status/2127296822217433524"
     ]
   },
   "NBC": {
@@ -1384,10 +1385,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2127293841669488912",
+    "last_guid": "https://twitter.com/clashreport/status/2127296651110822155",
     "seen": [
-      "https://twitter.com/clashreport/status/2126737250360942609",
-      "https://twitter.com/clashreport/status/2126744865434398999",
       "https://twitter.com/clashreport/status/2126758529964913092",
       "https://twitter.com/clashreport/status/2126758869187846203",
       "https://twitter.com/clashreport/status/2126777844881879435",
@@ -1485,7 +1484,9 @@
       "https://twitter.com/clashreport/status/2127289897115341285",
       "https://twitter.com/clashreport/status/2127291860993331673",
       "https://twitter.com/clashreport/status/2127293108421579180",
-      "https://twitter.com/clashreport/status/2127293841669488912"
+      "https://twitter.com/clashreport/status/2127293841669488912",
+      "https://twitter.com/clashreport/status/2127295188221489249",
+      "https://twitter.com/clashreport/status/2127296651110822155"
     ]
   }
 }
