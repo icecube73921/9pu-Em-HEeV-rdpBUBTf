@@ -3,7 +3,6 @@ Iran Intl = IranIntlbrk
 CNN = cnnbrk
 Sky News = SkyNewsArabia_B
 Shin = hey_itsmyturn
-Reuters = ReutersPolitics
 NetBlocks = netblocks
 France24 = BreakingF24_ar
 GlobalQuake = Global_Quake
