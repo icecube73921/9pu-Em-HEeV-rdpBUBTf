@@ -213,9 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2127730517546295468",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2127732814695313680",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2127228418966405525",
       "https://twitter.com/SkyNewsArabia_B/status/2127228671979311254",
       "https://twitter.com/SkyNewsArabia_B/status/2127228925139153132",
       "https://twitter.com/SkyNewsArabia_B/status/2127229051278696483",
@@ -314,7 +313,8 @@
       "https://twitter.com/SkyNewsArabia_B/status/2127722791290232883",
       "https://twitter.com/SkyNewsArabia_B/status/2127726148700532772",
       "https://twitter.com/SkyNewsArabia_B/status/2127726729716437502",
-      "https://twitter.com/SkyNewsArabia_B/status/2127730517546295468"
+      "https://twitter.com/SkyNewsArabia_B/status/2127730517546295468",
+      "https://twitter.com/SkyNewsArabia_B/status/2127732814695313680"
     ]
   },
   "Shin": {
@@ -560,10 +560,8 @@
   },
   "Open Source Intel": {
     "username": "Osint613",
-    "last_guid": "https://twitter.com/Osint613/status/2127723993776144734",
+    "last_guid": "https://twitter.com/Osint613/status/2127734283129295285",
     "seen": [
-      "https://twitter.com/Osint613/status/2127316519235252499",
-      "https://twitter.com/Osint613/status/2127320467849535667",
       "https://twitter.com/Osint613/status/2127325781994922337",
       "https://twitter.com/Osint613/status/2127334204656517273",
       "https://twitter.com/Osint613/status/2127335451937698168",
@@ -661,7 +659,9 @@
       "https://twitter.com/Osint613/status/2127722227705708875",
       "https://twitter.com/Osint613/status/2127722719898698002",
       "https://twitter.com/Osint613/status/2127723478350467335",
-      "https://twitter.com/Osint613/status/2127723993776144734"
+      "https://twitter.com/Osint613/status/2127723993776144734",
+      "https://twitter.com/Osint613/status/2127732457273262097",
+      "https://twitter.com/Osint613/status/2127734283129295285"
     ]
   },
   "Channel 14": {
@@ -772,9 +772,8 @@
   },
   "MiddleEast24": {
     "username": "MiddleEast_24",
-    "last_guid": "https://twitter.com/MiddleEast_24/status/2127726863703327215",
+    "last_guid": "https://twitter.com/MiddleEast_24/status/2127734707773489236",
     "seen": [
-      "https://twitter.com/MiddleEast_24/status/2125976780171301035",
       "https://twitter.com/MiddleEast_24/status/2125983166158827853",
       "https://twitter.com/MiddleEast_24/status/2125998265619620321",
       "https://twitter.com/MiddleEast_24/status/2126013365072073038",
@@ -873,7 +872,8 @@
       "https://twitter.com/MiddleEast_24/status/2127692166612812223",
       "https://twitter.com/MiddleEast_24/status/2127704508922757446",
       "https://twitter.com/MiddleEast_24/status/2127719608744542578",
-      "https://twitter.com/MiddleEast_24/status/2127726863703327215"
+      "https://twitter.com/MiddleEast_24/status/2127726863703327215",
+      "https://twitter.com/MiddleEast_24/status/2127734707773489236"
     ]
   },
   "NBC": {
@@ -1286,9 +1286,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2127729422522630468",
+    "last_guid": "https://twitter.com/clashreport/status/2127733329008996691",
     "seen": [
-      "https://twitter.com/clashreport/status/2127398492960342223",
       "https://twitter.com/clashreport/status/2127402276507820095",
       "https://twitter.com/clashreport/status/2127403047433171345",
       "https://twitter.com/clashreport/status/2127407347588874588",
@@ -1387,7 +1386,8 @@
       "https://twitter.com/clashreport/status/2127726657309946032",
       "https://twitter.com/clashreport/status/2127725090682933264",
       "https://twitter.com/clashreport/status/2127725345692348748",
-      "https://twitter.com/clashreport/status/2127729422522630468"
+      "https://twitter.com/clashreport/status/2127729422522630468",
+      "https://twitter.com/clashreport/status/2127733329008996691"
     ]
   }
 }
