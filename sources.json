@@ -319,9 +319,8 @@
   },
   "Shin": {
     "username": "hey_itsmyturn",
-    "last_guid": "https://twitter.com/hey_itsmyturn/status/2128226966977323092",
+    "last_guid": "https://twitter.com/hey_itsmyturn/status/2128229848745234743",
     "seen": [
-      "https://twitter.com/hey_itsmyturn/status/2127679477413003361",
       "https://twitter.com/hey_itsmyturn/status/2127679793638285779",
       "https://twitter.com/hey_itsmyturn/status/2127680279829442916",
       "https://twitter.com/hey_itsmyturn/status/2127688484295000478",
@@ -420,7 +419,8 @@
       "https://twitter.com/hey_itsmyturn/status/2128216379035918738",
       "https://twitter.com/hey_itsmyturn/status/2128223854833160553",
       "https://twitter.com/hey_itsmyturn/status/2128226782578897078",
-      "https://twitter.com/hey_itsmyturn/status/2128226966977323092"
+      "https://twitter.com/hey_itsmyturn/status/2128226966977323092",
+      "https://twitter.com/hey_itsmyturn/status/2128229848745234743"
     ]
   },
   "NetBlocks": {
@@ -565,11 +565,8 @@
   },
   "Open Source Intel": {
     "username": "Osint613",
-    "last_guid": "https://twitter.com/Osint613/status/2128227691757294053",
+    "last_guid": "https://twitter.com/Osint613/status/2128229858102911183",
     "seen": [
-      "https://twitter.com/Osint613/status/2127881671198327013",
-      "https://twitter.com/Osint613/status/2127882483865678278",
-      "https://twitter.com/Osint613/status/2127883470886117861",
       "https://twitter.com/Osint613/status/2127900813267968136",
       "https://twitter.com/Osint613/status/2127904323829125366",
       "https://twitter.com/Osint613/status/2127914437420142918",
@@ -666,7 +663,10 @@
       "https://twitter.com/Osint613/status/2128220944825020611",
       "https://twitter.com/Osint613/status/2128222070441943473",
       "https://twitter.com/Osint613/status/2128223960017907949",
-      "https://twitter.com/Osint613/status/2128227691757294053"
+      "https://twitter.com/Osint613/status/2128227691757294053",
+      "https://twitter.com/Osint613/status/2128228917702000855",
+      "https://twitter.com/Osint613/status/2128229602942140652",
+      "https://twitter.com/Osint613/status/2128229858102911183"
     ]
   },
   "Channel 14": {
@@ -1300,10 +1300,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2128227912855986420",
+    "last_guid": "https://twitter.com/clashreport/status/2128229660592857088",
     "seen": [
-      "https://twitter.com/clashreport/status/2128082826188710230",
-      "https://twitter.com/clashreport/status/2128082927342772427",
       "https://twitter.com/clashreport/status/2128083475848646917",
       "https://twitter.com/clashreport/status/2128083727779496429",
       "https://twitter.com/clashreport/status/2128083938719470018",
@@ -1401,7 +1399,9 @@
       "https://twitter.com/clashreport/status/2128226974405710237",
       "https://twitter.com/clashreport/status/2128227191834152987",
       "https://twitter.com/clashreport/status/2128227625327824917",
-      "https://twitter.com/clashreport/status/2128227912855986420"
+      "https://twitter.com/clashreport/status/2128227912855986420",
+      "https://twitter.com/clashreport/status/2128228138710651339",
+      "https://twitter.com/clashreport/status/2128229660592857088"
     ]
   }
 }
