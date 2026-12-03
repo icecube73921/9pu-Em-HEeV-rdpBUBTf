@@ -213,10 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128512665094123705",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128518773762355627",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2128422100730052622",
-      "https://twitter.com/SkyNewsArabia_B/status/2128422201632452729",
       "https://twitter.com/SkyNewsArabia_B/status/2128422277608038476",
       "https://twitter.com/SkyNewsArabia_B/status/2128423390554071249",
       "https://twitter.com/SkyNewsArabia_B/status/2128423392990879797",
@@ -314,7 +312,9 @@
       "https://twitter.com/SkyNewsArabia_B/status/2128509407701127269",
       "https://twitter.com/SkyNewsArabia_B/status/2128509432120455419",
       "https://twitter.com/SkyNewsArabia_B/status/2128509609333989647",
-      "https://twitter.com/SkyNewsArabia_B/status/2128512665094123705"
+      "https://twitter.com/SkyNewsArabia_B/status/2128512665094123705",
+      "https://twitter.com/SkyNewsArabia_B/status/2128518471604752659",
+      "https://twitter.com/SkyNewsArabia_B/status/2128518773762355627"
     ]
   },
   "Shin": {
@@ -779,9 +779,8 @@
   },
   "MiddleEast24": {
     "username": "MiddleEast_24",
-    "last_guid": "https://twitter.com/MiddleEast_24/status/2128504782335975670",
+    "last_guid": "https://twitter.com/MiddleEast_24/status/2128519881314509180",
     "seen": [
-      "https://twitter.com/MiddleEast_24/status/2127040130896756986",
       "https://twitter.com/MiddleEast_24/status/2127043927865720929",
       "https://twitter.com/MiddleEast_24/status/2127055230655496446",
       "https://twitter.com/MiddleEast_24/status/2127070329826619549",
@@ -880,7 +879,8 @@
       "https://twitter.com/MiddleEast_24/status/2128459483840176580",
       "https://twitter.com/MiddleEast_24/status/2128474583074291774",
       "https://twitter.com/MiddleEast_24/status/2128489682644206038",
-      "https://twitter.com/MiddleEast_24/status/2128504782335975670"
+      "https://twitter.com/MiddleEast_24/status/2128504782335975670",
+      "https://twitter.com/MiddleEast_24/status/2128519881314509180"
     ]
   },
   "NBC": {
@@ -1304,12 +1304,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2128517021822275738",
+    "last_guid": "https://twitter.com/clashreport/status/2128519873563340855",
     "seen": [
-      "https://twitter.com/clashreport/status/2128407039156052028",
-      "https://twitter.com/clashreport/status/2128410344670269734",
-      "https://twitter.com/clashreport/status/2128410639110398036",
-      "https://twitter.com/clashreport/status/2128411754250043698",
       "https://twitter.com/clashreport/status/2128424867548512409",
       "https://twitter.com/clashreport/status/2128431885747397084",
       "https://twitter.com/clashreport/status/2128437413819080724",
@@ -1405,7 +1401,11 @@
       "https://twitter.com/clashreport/status/2128515977230926151",
       "https://twitter.com/clashreport/status/2128516428399575326",
       "https://twitter.com/clashreport/status/2128516617600749638",
-      "https://twitter.com/clashreport/status/2128517021822275738"
+      "https://twitter.com/clashreport/status/2128517021822275738",
+      "https://twitter.com/clashreport/status/2128517515340898794",
+      "https://twitter.com/clashreport/status/2128518268717793644",
+      "https://twitter.com/clashreport/status/2128518953299276084",
+      "https://twitter.com/clashreport/status/2128519873563340855"
     ]
   }
 }
