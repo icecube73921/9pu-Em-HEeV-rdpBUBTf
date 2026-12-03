@@ -1,11 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2128421356182073423",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2128423278540935420",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2128158083260014751",
-      "https://twitter.com/IranIntlbrk/status/2128160117128573039",
-      "https://twitter.com/IranIntlbrk/status/2128160905414525025",
       "https://twitter.com/IranIntlbrk/status/2128162441171194160",
       "https://twitter.com/IranIntlbrk/status/2128163920804561207",
       "https://twitter.com/IranIntlbrk/status/2128164052459196460",
@@ -102,7 +99,10 @@
       "https://twitter.com/IranIntlbrk/status/2128413271065776381",
       "https://twitter.com/IranIntlbrk/status/2128413877700317590",
       "https://twitter.com/IranIntlbrk/status/2128419354157175049",
-      "https://twitter.com/IranIntlbrk/status/2128421356182073423"
+      "https://twitter.com/IranIntlbrk/status/2128421356182073423",
+      "https://twitter.com/IranIntlbrk/status/2128422122095538612",
+      "https://twitter.com/IranIntlbrk/status/2128422954719650004",
+      "https://twitter.com/IranIntlbrk/status/2128423278540935420"
     ]
   },
   "CNN": {
@@ -213,17 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128420308168425636",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128424021536776672",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2128150635510178069",
-      "https://twitter.com/SkyNewsArabia_B/status/2128150788057035257",
-      "https://twitter.com/SkyNewsArabia_B/status/2128150887881433317",
-      "https://twitter.com/SkyNewsArabia_B/status/2128151013895139654",
-      "https://twitter.com/SkyNewsArabia_B/status/2128154119621996798",
-      "https://twitter.com/SkyNewsArabia_B/status/2128161442650276107",
-      "https://twitter.com/SkyNewsArabia_B/status/2128161896163668004",
-      "https://twitter.com/SkyNewsArabia_B/status/2128161898181148702",
-      "https://twitter.com/SkyNewsArabia_B/status/2128163360642678849",
       "https://twitter.com/SkyNewsArabia_B/status/2128163713354285560",
       "https://twitter.com/SkyNewsArabia_B/status/2128163715501658271",
       "https://twitter.com/SkyNewsArabia_B/status/2128165912029401562",
@@ -314,7 +305,16 @@
       "https://twitter.com/SkyNewsArabia_B/status/2128412025105912079",
       "https://twitter.com/SkyNewsArabia_B/status/2128413261397889267",
       "https://twitter.com/SkyNewsArabia_B/status/2128418388271833502",
-      "https://twitter.com/SkyNewsArabia_B/status/2128420308168425636"
+      "https://twitter.com/SkyNewsArabia_B/status/2128420308168425636",
+      "https://twitter.com/SkyNewsArabia_B/status/2128422050348011926",
+      "https://twitter.com/SkyNewsArabia_B/status/2128422100730052622",
+      "https://twitter.com/SkyNewsArabia_B/status/2128422201632452729",
+      "https://twitter.com/SkyNewsArabia_B/status/2128422277608038476",
+      "https://twitter.com/SkyNewsArabia_B/status/2128423390554071249",
+      "https://twitter.com/SkyNewsArabia_B/status/2128423392990879797",
+      "https://twitter.com/SkyNewsArabia_B/status/2128423566635122973",
+      "https://twitter.com/SkyNewsArabia_B/status/2128423743617982936",
+      "https://twitter.com/SkyNewsArabia_B/status/2128424021536776672"
     ]
   },
   "Shin": {
@@ -565,9 +565,8 @@
   },
   "Open Source Intel": {
     "username": "Osint613",
-    "last_guid": "https://twitter.com/Osint613/status/2128421452978221098",
+    "last_guid": "https://twitter.com/Osint613/status/2128423534435484028",
     "seen": [
-      "https://twitter.com/Osint613/status/2128058248783610185",
       "https://twitter.com/Osint613/status/2128058930131599475",
       "https://twitter.com/Osint613/status/2128059027108307108",
       "https://twitter.com/Osint613/status/2123574544749220235",
@@ -666,7 +665,8 @@
       "https://twitter.com/Osint613/status/2128410921974280336",
       "https://twitter.com/Osint613/status/2128411321884606521",
       "https://twitter.com/Osint613/status/2128417516980777457",
-      "https://twitter.com/Osint613/status/2128421452978221098"
+      "https://twitter.com/Osint613/status/2128421452978221098",
+      "https://twitter.com/Osint613/status/2128423534435484028"
     ]
   },
   "Channel 14": {
