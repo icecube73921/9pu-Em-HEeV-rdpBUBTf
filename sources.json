@@ -1,11 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2128805929835770224",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2128808938766241797",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2128520593612087641",
-      "https://twitter.com/IranIntlbrk/status/2128521470993387666",
-      "https://twitter.com/IranIntlbrk/status/2128522679678550314",
       "https://twitter.com/IranIntlbrk/status/2128523850027876720",
       "https://twitter.com/IranIntlbrk/status/2128527339688513555",
       "https://twitter.com/IranIntlbrk/status/2128528226758643870",
@@ -102,7 +99,10 @@
       "https://twitter.com/IranIntlbrk/status/2128801708717621487",
       "https://twitter.com/IranIntlbrk/status/2128802601563201863",
       "https://twitter.com/IranIntlbrk/status/2128804960229900461",
-      "https://twitter.com/IranIntlbrk/status/2128805929835770224"
+      "https://twitter.com/IranIntlbrk/status/2128805929835770224",
+      "https://twitter.com/IranIntlbrk/status/2128807206812365090",
+      "https://twitter.com/IranIntlbrk/status/2128808235922870775",
+      "https://twitter.com/IranIntlbrk/status/2128808938766241797"
     ]
   },
   "CNN": {
@@ -213,12 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128805147140849666",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128809074158661928",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2128524228840526198",
-      "https://twitter.com/SkyNewsArabia_B/status/2128524455261655115",
-      "https://twitter.com/SkyNewsArabia_B/status/2128525288023929170",
-      "https://twitter.com/SkyNewsArabia_B/status/2128525363798224920",
       "https://twitter.com/SkyNewsArabia_B/status/2128525389102510507",
       "https://twitter.com/SkyNewsArabia_B/status/2128525970252640594",
       "https://twitter.com/SkyNewsArabia_B/status/2128526171960914049",
@@ -314,7 +310,11 @@
       "https://twitter.com/SkyNewsArabia_B/status/2128800666894344201",
       "https://twitter.com/SkyNewsArabia_B/status/2128800717205045506",
       "https://twitter.com/SkyNewsArabia_B/status/2128805122503537002",
-      "https://twitter.com/SkyNewsArabia_B/status/2128805147140849666"
+      "https://twitter.com/SkyNewsArabia_B/status/2128805147140849666",
+      "https://twitter.com/SkyNewsArabia_B/status/2128807187657142702",
+      "https://twitter.com/SkyNewsArabia_B/status/2128807364556107938",
+      "https://twitter.com/SkyNewsArabia_B/status/2128808194122383802",
+      "https://twitter.com/SkyNewsArabia_B/status/2128809074158661928"
     ]
   },
   "Shin": {
@@ -937,10 +937,8 @@
   },
   "FOX": {
     "username": "FoxNewsPolitics",
-    "last_guid": "https://twitter.com/foxnewspolitics/status/2128802834061918612",
+    "last_guid": "https://twitter.com/foxnewspolitics/status/2128807431946051869",
     "seen": [
-      "https://twitter.com/foxnewspolitics/status/2125908118009962932",
-      "https://twitter.com/foxnewspolitics/status/2125942046246805832",
       "https://twitter.com/foxnewspolitics/status/2126058317751767498",
       "https://twitter.com/foxnewspolitics/status/2126134315264377323",
       "https://twitter.com/foxnewspolitics/status/2126151927922839864",
@@ -1038,7 +1036,9 @@
       "https://twitter.com/foxnewspolitics/status/2128666608445100180",
       "https://twitter.com/foxnewspolitics/status/2128680277925134652",
       "https://twitter.com/foxnewspolitics/status/2128792013558669458",
-      "https://twitter.com/foxnewspolitics/status/2128802834061918612"
+      "https://twitter.com/foxnewspolitics/status/2128802834061918612",
+      "https://twitter.com/foxnewspolitics/status/2128807361376923860",
+      "https://twitter.com/foxnewspolitics/status/2128807431946051869"
     ]
   },
   "The New York Times": {
@@ -1149,7 +1149,7 @@
   },
   "TankerTrackers": {
     "username": "TankerTrackers",
-    "last_guid": "https://twitter.com/TankerTrackers/status/2128773229036880357",
+    "last_guid": "https://twitter.com/TankerTrackers/status/2128809336218460294",
     "seen": [
       "https://twitter.com/TankerTrackers/status/2119040747605279224",
       "https://twitter.com/TankerTrackers/status/2118305047071039513",
@@ -1198,7 +1198,8 @@
       "https://twitter.com/TankerTrackers/status/2128204308026114526",
       "https://twitter.com/TankerTrackers/status/2128325042668740966",
       "https://twitter.com/TankerTrackers/status/2128507995445211476",
-      "https://twitter.com/TankerTrackers/status/2128773229036880357"
+      "https://twitter.com/TankerTrackers/status/2128773229036880357",
+      "https://twitter.com/TankerTrackers/status/2128809336218460294"
     ]
   },
   "Al Jazeera": {
