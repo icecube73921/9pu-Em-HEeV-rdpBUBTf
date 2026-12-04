@@ -1,11 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2128971500153712845",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2128976801171157358",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2128829622762774528",
-      "https://twitter.com/IranIntlbrk/status/2128830231968469225",
-      "https://twitter.com/IranIntlbrk/status/2128831462917177618",
       "https://twitter.com/IranIntlbrk/status/2128831584090435719",
       "https://twitter.com/IranIntlbrk/status/2128831817553961087",
       "https://twitter.com/IranIntlbrk/status/2128832265421500640",
@@ -102,7 +99,10 @@
       "https://twitter.com/IranIntlbrk/status/2128967423789596861",
       "https://twitter.com/IranIntlbrk/status/2128969352783515848",
       "https://twitter.com/IranIntlbrk/status/2128970045296722426",
-      "https://twitter.com/IranIntlbrk/status/2128971500153712845"
+      "https://twitter.com/IranIntlbrk/status/2128971500153712845",
+      "https://twitter.com/IranIntlbrk/status/2128976051019694445",
+      "https://twitter.com/IranIntlbrk/status/2128976509323165706",
+      "https://twitter.com/IranIntlbrk/status/2128976801171157358"
     ]
   },
   "CNN": {
@@ -1312,9 +1312,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2128949918660538876",
+    "last_guid": "https://twitter.com/clashreport/status/2128976151418925341",
     "seen": [
-      "https://twitter.com/clashreport/status/2128592018989613075",
       "https://twitter.com/clashreport/status/2128592382698381531",
       "https://twitter.com/clashreport/status/2128592826443481564",
       "https://twitter.com/clashreport/status/2128593062989385810",
@@ -1413,7 +1412,8 @@
       "https://twitter.com/clashreport/status/2128946866561692094",
       "https://twitter.com/clashreport/status/2128947874738131271",
       "https://twitter.com/clashreport/status/2128948466076528796",
-      "https://twitter.com/clashreport/status/2128949918660538876"
+      "https://twitter.com/clashreport/status/2128949918660538876",
+      "https://twitter.com/clashreport/status/2128976151418925341"
     ]
   }
 }
