@@ -213,9 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128883916564230217",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128890806383898804",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2128790057381408779",
       "https://twitter.com/SkyNewsArabia_B/status/2128791068384915547",
       "https://twitter.com/SkyNewsArabia_B/status/2128791093122830726",
       "https://twitter.com/SkyNewsArabia_B/status/2128791421121712274",
@@ -314,7 +313,8 @@
       "https://twitter.com/SkyNewsArabia_B/status/2128883693628637528",
       "https://twitter.com/SkyNewsArabia_B/status/2128883815603228927",
       "https://twitter.com/SkyNewsArabia_B/status/2128883891712950643",
-      "https://twitter.com/SkyNewsArabia_B/status/2128883916564230217"
+      "https://twitter.com/SkyNewsArabia_B/status/2128883916564230217",
+      "https://twitter.com/SkyNewsArabia_B/status/2128890806383898804"
     ]
   },
   "Shin": {
@@ -1310,12 +1310,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2128884382576558382",
+    "last_guid": "https://twitter.com/clashreport/status/2128893575085617328",
     "seen": [
-      "https://twitter.com/clashreport/status/2128526078163694060",
-      "https://twitter.com/clashreport/status/2128526521711112602",
-      "https://twitter.com/clashreport/status/2128526777396113516",
-      "https://twitter.com/clashreport/status/2128527079952036248",
       "https://twitter.com/clashreport/status/2128533792637726966",
       "https://twitter.com/clashreport/status/2128536575244177852",
       "https://twitter.com/clashreport/status/2128536946582421587",
@@ -1411,7 +1407,11 @@
       "https://twitter.com/clashreport/status/2128862076407828705",
       "https://twitter.com/clashreport/status/2128862119940481150",
       "https://twitter.com/clashreport/status/2128862340422770723",
-      "https://twitter.com/clashreport/status/2128884382576558382"
+      "https://twitter.com/clashreport/status/2128884382576558382",
+      "https://twitter.com/clashreport/status/2128889140947165210",
+      "https://twitter.com/clashreport/status/2128889225881735605",
+      "https://twitter.com/clashreport/status/2128889770935808402",
+      "https://twitter.com/clashreport/status/2128893575085617328"
     ]
   }
 }
