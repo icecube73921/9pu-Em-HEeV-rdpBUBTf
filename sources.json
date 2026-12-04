@@ -213,12 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128781372009726005",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2128782988548964587",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2128473550487224745",
-      "https://twitter.com/SkyNewsArabia_B/status/2128475192355881209",
-      "https://twitter.com/SkyNewsArabia_B/status/2128476026305134724",
-      "https://twitter.com/SkyNewsArabia_B/status/2128476833750626644",
       "https://twitter.com/SkyNewsArabia_B/status/2128476985311875109",
       "https://twitter.com/SkyNewsArabia_B/status/2128478322942496956",
       "https://twitter.com/SkyNewsArabia_B/status/2128478373529952658",
@@ -314,7 +310,11 @@
       "https://twitter.com/SkyNewsArabia_B/status/2128781195614044308",
       "https://twitter.com/SkyNewsArabia_B/status/2128781246000165136",
       "https://twitter.com/SkyNewsArabia_B/status/2128781322248466902",
-      "https://twitter.com/SkyNewsArabia_B/status/2128781372009726005"
+      "https://twitter.com/SkyNewsArabia_B/status/2128781372009726005",
+      "https://twitter.com/SkyNewsArabia_B/status/2128781119764185312",
+      "https://twitter.com/SkyNewsArabia_B/status/2128782028732764634",
+      "https://twitter.com/SkyNewsArabia_B/status/2128782710730838094",
+      "https://twitter.com/SkyNewsArabia_B/status/2128782988548964587"
     ]
   },
   "Shin": {
@@ -568,9 +568,8 @@
   },
   "Open Source Intel": {
     "username": "Osint613",
-    "last_guid": "https://twitter.com/Osint613/status/2128776796178931862",
+    "last_guid": "https://twitter.com/Osint613/status/2128782597308178854",
     "seen": [
-      "https://twitter.com/Osint613/status/2128398746366959746",
       "https://twitter.com/Osint613/status/2128400495442280840",
       "https://twitter.com/Osint613/status/2128401133307846913",
       "https://twitter.com/Osint613/status/2128402182588313616",
@@ -669,7 +668,8 @@
       "https://twitter.com/Osint613/status/2128773991468859607",
       "https://twitter.com/Osint613/status/2128774328409895026",
       "https://twitter.com/Osint613/status/2128775215819698294",
-      "https://twitter.com/Osint613/status/2128776796178931862"
+      "https://twitter.com/Osint613/status/2128776796178931862",
+      "https://twitter.com/Osint613/status/2128782597308178854"
     ]
   },
   "Channel 14": {
