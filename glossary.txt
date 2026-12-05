@@ -1491,3 +1491,4 @@ Ghalibaf = قالیباف
 Mohammad Bagher = محمدباقر
 Elon = ایلان
 مراسلتنا = خبرنگار ما
+Morocco = مراکش
