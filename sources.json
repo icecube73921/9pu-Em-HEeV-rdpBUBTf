@@ -1,9 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2128999532801171606",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2129000547470430697",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2128841644892115455",
       "https://twitter.com/IranIntlbrk/status/2128844252083847489",
       "https://twitter.com/IranIntlbrk/status/2128845820774465885",
       "https://twitter.com/IranIntlbrk/status/2128845948595908766",
@@ -102,7 +101,8 @@
       "https://twitter.com/IranIntlbrk/status/2128994331436732880",
       "https://twitter.com/IranIntlbrk/status/2128995691674448330",
       "https://twitter.com/IranIntlbrk/status/2128999082186465748",
-      "https://twitter.com/IranIntlbrk/status/2128999532801171606"
+      "https://twitter.com/IranIntlbrk/status/2128999532801171606",
+      "https://twitter.com/IranIntlbrk/status/2129000547470430697"
     ]
   },
   "CNN": {
@@ -213,10 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2129000327412343163",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2129000528428560527",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2128838067243102571",
-      "https://twitter.com/SkyNewsArabia_B/status/2128838218246410407",
       "https://twitter.com/SkyNewsArabia_B/status/2128838268473278922",
       "https://twitter.com/SkyNewsArabia_B/status/2128840433136775198",
       "https://twitter.com/SkyNewsArabia_B/status/2128840710048882991",
@@ -314,7 +312,9 @@
       "https://twitter.com/SkyNewsArabia_B/status/2128998560113070267",
       "https://twitter.com/SkyNewsArabia_B/status/2128999241574134063",
       "https://twitter.com/SkyNewsArabia_B/status/2128999266635116760",
-      "https://twitter.com/SkyNewsArabia_B/status/2129000327412343163"
+      "https://twitter.com/SkyNewsArabia_B/status/2129000327412343163",
+      "https://twitter.com/SkyNewsArabia_B/status/2128998485055902060",
+      "https://twitter.com/SkyNewsArabia_B/status/2129000528428560527"
     ]
   },
   "Shin": {
@@ -1206,9 +1206,8 @@
   },
   "Al Jazeera": {
     "username": "AJENews",
-    "last_guid": "https://twitter.com/AJENews/status/2128920180658991404",
+    "last_guid": "https://twitter.com/AJENews/status/2129003150094782542",
     "seen": [
-      "https://twitter.com/AJENews/status/2121068049172467995",
       "https://twitter.com/AJENews/status/2120959777828159913",
       "https://twitter.com/AJENews/status/2120950138227085706",
       "https://twitter.com/AJENews/status/2120944899608416261",
@@ -1307,14 +1306,14 @@
       "https://twitter.com/AJENews/status/2128779595541283026",
       "https://twitter.com/AJENews/status/2128780366043324855",
       "https://twitter.com/AJENews/status/2128906703034880230",
-      "https://twitter.com/AJENews/status/2128920180658991404"
+      "https://twitter.com/AJENews/status/2128920180658991404",
+      "https://twitter.com/AJENews/status/2129003150094782542"
     ]
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2128999975875191054",
+    "last_guid": "https://twitter.com/clashreport/status/2128998374967775278",
     "seen": [
-      "https://twitter.com/clashreport/status/2128728738737102984",
       "https://twitter.com/clashreport/status/2128732885221875730",
       "https://twitter.com/clashreport/status/2128738411452268829",
       "https://twitter.com/clashreport/status/2128742774849614069",
@@ -1413,7 +1412,8 @@
       "https://twitter.com/clashreport/status/2128998924178387208",
       "https://twitter.com/clashreport/status/2128999101719282124",
       "https://twitter.com/clashreport/status/2128999620181410302",
-      "https://twitter.com/clashreport/status/2128999975875191054"
+      "https://twitter.com/clashreport/status/2128999975875191054",
+      "https://twitter.com/clashreport/status/2128998374967775278"
     ]
   }
 }
