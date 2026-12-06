@@ -677,9 +677,8 @@
   },
   "Channel 14": {
     "username": "c14english",
-    "last_guid": "https://twitter.com/c14english/status/2129552590690013632",
+    "last_guid": "https://twitter.com/c14english/status/2129562765983355024",
     "seen": [
-      "https://twitter.com/c14english/status/2127876999590855129",
       "https://twitter.com/c14english/status/2127881499731218462",
       "https://twitter.com/c14english/status/2128044681095205336",
       "https://twitter.com/c14english/status/2128048795296358438",
@@ -778,7 +777,8 @@
       "https://twitter.com/c14english/status/2129538728104210715",
       "https://twitter.com/c14english/status/2129543850238607795",
       "https://twitter.com/c14english/status/2129548460605243495",
-      "https://twitter.com/c14english/status/2129552590690013632"
+      "https://twitter.com/c14english/status/2129552590690013632",
+      "https://twitter.com/c14english/status/2129562765983355024"
     ]
   },
   "MiddleEast24": {
@@ -944,10 +944,8 @@
   },
   "FOX": {
     "username": "FoxNewsPolitics",
-    "last_guid": "https://twitter.com/foxnewspolitics/status/2129546744711307324",
+    "last_guid": "https://twitter.com/foxnewspolitics/status/2129562058085818780",
     "seen": [
-      "https://twitter.com/foxnewspolitics/status/2127476848833843669",
-      "https://twitter.com/foxnewspolitics/status/2127490688224997769",
       "https://twitter.com/foxnewspolitics/status/2127500245441622284",
       "https://twitter.com/foxnewspolitics/status/2127552846052864278",
       "https://twitter.com/foxnewspolitics/status/2127704858392433055",
@@ -1045,14 +1043,15 @@
       "https://twitter.com/foxnewspolitics/status/2129501371632406878",
       "https://twitter.com/foxnewspolitics/status/2129516757488746811",
       "https://twitter.com/foxnewspolitics/status/2129531866483224613",
-      "https://twitter.com/foxnewspolitics/status/2129546744711307324"
+      "https://twitter.com/foxnewspolitics/status/2129546744711307324",
+      "https://twitter.com/foxnewspolitics/status/2129562011654873178",
+      "https://twitter.com/foxnewspolitics/status/2129562058085818780"
     ]
   },
   "The New York Times": {
     "username": "nytimes",
-    "last_guid": "https://twitter.com/nytimes/status/2129332510353920221",
+    "last_guid": "https://twitter.com/nytimes/status/2129564021397299496",
     "seen": [
-      "https://twitter.com/nytimes/status/2127558324530884930",
       "https://twitter.com/nytimes/status/2127570074055938507",
       "https://twitter.com/nytimes/status/2127591049023434832",
       "https://twitter.com/nytimes/status/2127617542588096779",
@@ -1151,7 +1150,8 @@
       "https://twitter.com/nytimes/status/2129285260080713872",
       "https://twitter.com/nytimes/status/2129299281546739920",
       "https://twitter.com/nytimes/status/2129321591372939730",
-      "https://twitter.com/nytimes/status/2129332510353920221"
+      "https://twitter.com/nytimes/status/2129332510353920221",
+      "https://twitter.com/nytimes/status/2129564021397299496"
     ]
   },
   "TankerTrackers": {
