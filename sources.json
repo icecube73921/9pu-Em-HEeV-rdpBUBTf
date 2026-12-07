@@ -946,9 +946,8 @@
   },
   "FOX": {
     "username": "FoxNewsPolitics",
-    "last_guid": "https://twitter.com/foxnewspolitics/status/2130045955177365915",
+    "last_guid": "https://twitter.com/foxnewspolitics/status/2130050481267654734",
     "seen": [
-      "https://twitter.com/foxnewspolitics/status/2127829167375032333",
       "https://twitter.com/foxnewspolitics/status/2127840740629975045",
       "https://twitter.com/foxnewspolitics/status/2127850807270010940",
       "https://twitter.com/foxnewspolitics/status/2127860936145011029",
@@ -1047,7 +1046,8 @@
       "https://twitter.com/foxnewspolitics/status/2130015255241937271",
       "https://twitter.com/foxnewspolitics/status/2130022838442831882",
       "https://twitter.com/foxnewspolitics/status/2130023812758680006",
-      "https://twitter.com/foxnewspolitics/status/2130045955177365915"
+      "https://twitter.com/foxnewspolitics/status/2130045955177365915",
+      "https://twitter.com/foxnewspolitics/status/2130050481267654734"
     ]
   },
   "The New York Times": {
@@ -1321,10 +1321,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2130049358687060080",
+    "last_guid": "https://twitter.com/clashreport/status/2130050750638395797",
     "seen": [
-      "https://twitter.com/clashreport/status/2129910262085894588",
-      "https://twitter.com/clashreport/status/2129910709945241899",
       "https://twitter.com/clashreport/status/2129911072144392409",
       "https://twitter.com/clashreport/status/2129458075379867991",
       "https://twitter.com/clashreport/status/2129912257119424854",
@@ -1422,7 +1420,9 @@
       "https://twitter.com/clashreport/status/2130047582374400350",
       "https://twitter.com/clashreport/status/2130048143110926494",
       "https://twitter.com/clashreport/status/2130048498158440876",
-      "https://twitter.com/clashreport/status/2130049358687060080"
+      "https://twitter.com/clashreport/status/2130049358687060080",
+      "https://twitter.com/clashreport/status/2130050451886215480",
+      "https://twitter.com/clashreport/status/2130050750638395797"
     ]
   }
 }
