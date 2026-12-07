@@ -1,11 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2129753792195260533",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2129762720891208109",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2129557014552408562",
-      "https://twitter.com/IranIntlbrk/status/2129564309474906513",
-      "https://twitter.com/IranIntlbrk/status/2129566905744646607",
       "https://twitter.com/IranIntlbrk/status/2129568180641116613",
       "https://twitter.com/IranIntlbrk/status/2129569511275942209",
       "https://twitter.com/IranIntlbrk/status/2129572656097996863",
@@ -102,7 +99,10 @@
       "https://twitter.com/IranIntlbrk/status/2129728842734649692",
       "https://twitter.com/IranIntlbrk/status/2129734863758512436",
       "https://twitter.com/IranIntlbrk/status/2129736335330095571",
-      "https://twitter.com/IranIntlbrk/status/2129753792195260533"
+      "https://twitter.com/IranIntlbrk/status/2129753792195260533",
+      "https://twitter.com/IranIntlbrk/status/2129760671243919458",
+      "https://twitter.com/IranIntlbrk/status/2129761656628502932",
+      "https://twitter.com/IranIntlbrk/status/2129762720891208109"
     ]
   },
   "CNN": {
@@ -1051,9 +1051,8 @@
   },
   "The New York Times": {
     "username": "nytimes",
-    "last_guid": "https://twitter.com/nytimes/status/2129666957578256683",
+    "last_guid": "https://twitter.com/nytimes/status/2129761814808261005",
     "seen": [
-      "https://twitter.com/nytimes/status/2127788964161429533",
       "https://twitter.com/nytimes/status/2127795092253483125",
       "https://twitter.com/nytimes/status/2127798285389766929",
       "https://twitter.com/nytimes/status/2127804942844912105",
@@ -1152,7 +1151,8 @@
       "https://twitter.com/nytimes/status/2129592806507413806",
       "https://twitter.com/nytimes/status/2129600777471545388",
       "https://twitter.com/nytimes/status/2129649313500241951",
-      "https://twitter.com/nytimes/status/2129666957578256683"
+      "https://twitter.com/nytimes/status/2129666957578256683",
+      "https://twitter.com/nytimes/status/2129761814808261005"
     ]
   },
   "TankerTrackers": {
