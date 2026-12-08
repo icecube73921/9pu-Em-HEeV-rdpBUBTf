@@ -1052,9 +1052,8 @@
   },
   "The New York Times": {
     "username": "nytimes",
-    "last_guid": "https://twitter.com/nytimes/status/2130112643478229445",
+    "last_guid": "https://twitter.com/nytimes/status/2130122973805977760",
     "seen": [
-      "https://twitter.com/nytimes/status/2128145505607614861",
       "https://twitter.com/nytimes/status/2128149961741099174",
       "https://twitter.com/nytimes/status/2128160090368692533",
       "https://twitter.com/nytimes/status/2128161413315092627",
@@ -1153,7 +1152,8 @@
       "https://twitter.com/nytimes/status/2130069845316100546",
       "https://twitter.com/nytimes/status/2130090008514085170",
       "https://twitter.com/nytimes/status/2130105483180826707",
-      "https://twitter.com/nytimes/status/2130112643478229445"
+      "https://twitter.com/nytimes/status/2130112643478229445",
+      "https://twitter.com/nytimes/status/2130122973805977760"
     ]
   },
   "TankerTrackers": {
