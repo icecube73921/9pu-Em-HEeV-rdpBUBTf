@@ -213,9 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2130409722234958029",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2130415398642495898",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2130234845838381382",
       "https://twitter.com/SkyNewsArabia_B/status/2130238552638476553",
       "https://twitter.com/SkyNewsArabia_B/status/2130243066636423444",
       "https://twitter.com/SkyNewsArabia_B/status/2130243519508005254",
@@ -314,7 +313,8 @@
       "https://twitter.com/SkyNewsArabia_B/status/2130397665506812324",
       "https://twitter.com/SkyNewsArabia_B/status/2130404752030892118",
       "https://twitter.com/SkyNewsArabia_B/status/2130409016555983134",
-      "https://twitter.com/SkyNewsArabia_B/status/2130409722234958029"
+      "https://twitter.com/SkyNewsArabia_B/status/2130409722234958029",
+      "https://twitter.com/SkyNewsArabia_B/status/2130415398642495898"
     ]
   },
   "Shin": {
@@ -1324,10 +1324,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2130410716955816231",
+    "last_guid": "https://twitter.com/clashreport/status/2130416847157596476",
     "seen": [
-      "https://twitter.com/clashreport/status/2130231490126422351",
-      "https://twitter.com/clashreport/status/2130233667448426867",
       "https://twitter.com/clashreport/status/2130234735385280718",
       "https://twitter.com/clashreport/status/2130235098784055784",
       "https://twitter.com/clashreport/status/2130238129579901226",
@@ -1425,7 +1423,9 @@
       "https://twitter.com/clashreport/status/2130407419163402697",
       "https://twitter.com/clashreport/status/2130408666675270122",
       "https://twitter.com/clashreport/status/2130409399432704487",
-      "https://twitter.com/clashreport/status/2130410716955816231"
+      "https://twitter.com/clashreport/status/2130410716955816231",
+      "https://twitter.com/clashreport/status/2130416480323874909",
+      "https://twitter.com/clashreport/status/2130416847157596476"
     ]
   }
 }
