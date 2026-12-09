@@ -685,10 +685,8 @@
   },
   "Channel 14": {
     "username": "c14english",
-    "last_guid": "https://twitter.com/c14english/status/2130682833588928858",
+    "last_guid": "https://twitter.com/c14english/status/2130688121972957387",
     "seen": [
-      "https://twitter.com/c14english/status/2128857376048480609",
-      "https://twitter.com/c14english/status/2128859377071272033",
       "https://twitter.com/c14english/status/2129237989435818222",
       "https://twitter.com/c14english/status/2129240931866230977",
       "https://twitter.com/c14english/status/2129252105433080195",
@@ -786,14 +784,15 @@
       "https://twitter.com/c14english/status/2130655832991797587",
       "https://twitter.com/c14english/status/2130673844985999501",
       "https://twitter.com/c14english/status/2130674541290521054",
-      "https://twitter.com/c14english/status/2130682833588928858"
+      "https://twitter.com/c14english/status/2130682833588928858",
+      "https://twitter.com/c14english/status/2130687120675115307",
+      "https://twitter.com/c14english/status/2130688121972957387"
     ]
   },
   "MiddleEast24": {
     "username": "MiddleEast_24",
-    "last_guid": "https://twitter.com/MiddleEast_24/status/2130679109173043399",
+    "last_guid": "https://twitter.com/MiddleEast_24/status/2130688923294978162",
     "seen": [
-      "https://twitter.com/MiddleEast_24/status/2129169160458457354",
       "https://twitter.com/MiddleEast_24/status/2129184259361645001",
       "https://twitter.com/MiddleEast_24/status/2129231620569776525",
       "https://twitter.com/MiddleEast_24/status/2129244657460576752",
@@ -892,7 +891,8 @@
       "https://twitter.com/MiddleEast_24/status/2130648910217818142",
       "https://twitter.com/MiddleEast_24/status/2130653331949310292",
       "https://twitter.com/MiddleEast_24/status/2130664009527603213",
-      "https://twitter.com/MiddleEast_24/status/2130679109173043399"
+      "https://twitter.com/MiddleEast_24/status/2130679109173043399",
+      "https://twitter.com/MiddleEast_24/status/2130688923294978162"
     ]
   },
   "NBC": {
@@ -952,9 +952,8 @@
   },
   "FOX": {
     "username": "FoxNewsPolitics",
-    "last_guid": "https://twitter.com/foxnewspolitics/status/2130680888526807454",
+    "last_guid": "https://twitter.com/foxnewspolitics/status/2130687178569351642",
     "seen": [
-      "https://twitter.com/foxnewspolitics/status/2128197089897422980",
       "https://twitter.com/foxnewspolitics/status/2128203139862122578",
       "https://twitter.com/foxnewspolitics/status/2128206152932655587",
       "https://twitter.com/foxnewspolitics/status/2128221430903173501",
@@ -1053,7 +1052,8 @@
       "https://twitter.com/foxnewspolitics/status/2130619128281235660",
       "https://twitter.com/foxnewspolitics/status/2130650686388150351",
       "https://twitter.com/foxnewspolitics/status/2130676847193264631",
-      "https://twitter.com/foxnewspolitics/status/2130680888526807454"
+      "https://twitter.com/foxnewspolitics/status/2130680888526807454",
+      "https://twitter.com/foxnewspolitics/status/2130687178569351642"
     ]
   },
   "The New York Times": {
@@ -1328,9 +1328,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2130679706869493799",
+    "last_guid": "https://twitter.com/clashreport/status/2130688502576615694",
     "seen": [
-      "https://twitter.com/clashreport/status/2130550040485925115",
       "https://twitter.com/clashreport/status/2130550507328463074",
       "https://twitter.com/clashreport/status/2130551201766969531",
       "https://twitter.com/clashreport/status/2130551537994748138",
@@ -1429,7 +1428,8 @@
       "https://twitter.com/clashreport/status/2130674497090986000",
       "https://twitter.com/clashreport/status/2130678954230960335",
       "https://twitter.com/clashreport/status/2130679326194430449",
-      "https://twitter.com/clashreport/status/2130679706869493799"
+      "https://twitter.com/clashreport/status/2130679706869493799",
+      "https://twitter.com/clashreport/status/2130688502576615694"
     ]
   }
 }
