@@ -1,10 +1,8 @@
 {
   "Iran Intl": {
     "username": "IranIntlbrk",
-    "last_guid": "https://twitter.com/IranIntlbrk/status/2130674303612211246",
+    "last_guid": "https://twitter.com/IranIntlbrk/status/2130678615302115662",
     "seen": [
-      "https://twitter.com/IranIntlbrk/status/2130499936382767347",
-      "https://twitter.com/IranIntlbrk/status/2130500347957559588",
       "https://twitter.com/IranIntlbrk/status/2130500393020924095",
       "https://twitter.com/IranIntlbrk/status/2130520247598035181",
       "https://twitter.com/IranIntlbrk/status/2130520612984476043",
@@ -102,7 +100,9 @@
       "https://twitter.com/IranIntlbrk/status/2130670880779125236",
       "https://twitter.com/IranIntlbrk/status/2130672026528764042",
       "https://twitter.com/IranIntlbrk/status/2130673303077503445",
-      "https://twitter.com/IranIntlbrk/status/2130674303612211246"
+      "https://twitter.com/IranIntlbrk/status/2130674303612211246",
+      "https://twitter.com/IranIntlbrk/status/2130677826575565033",
+      "https://twitter.com/IranIntlbrk/status/2130678615302115662"
     ]
   },
   "CNN": {
@@ -791,9 +791,8 @@
   },
   "MiddleEast24": {
     "username": "MiddleEast_24",
-    "last_guid": "https://twitter.com/MiddleEast_24/status/2130664009527603213",
+    "last_guid": "https://twitter.com/MiddleEast_24/status/2130679109173043399",
     "seen": [
-      "https://twitter.com/MiddleEast_24/status/2129154060443894179",
       "https://twitter.com/MiddleEast_24/status/2129169160458457354",
       "https://twitter.com/MiddleEast_24/status/2129184259361645001",
       "https://twitter.com/MiddleEast_24/status/2129231620569776525",
@@ -892,7 +891,8 @@
       "https://twitter.com/MiddleEast_24/status/2130633811134472415",
       "https://twitter.com/MiddleEast_24/status/2130648910217818142",
       "https://twitter.com/MiddleEast_24/status/2130653331949310292",
-      "https://twitter.com/MiddleEast_24/status/2130664009527603213"
+      "https://twitter.com/MiddleEast_24/status/2130664009527603213",
+      "https://twitter.com/MiddleEast_24/status/2130679109173043399"
     ]
   },
   "NBC": {
@@ -952,9 +952,8 @@
   },
   "FOX": {
     "username": "FoxNewsPolitics",
-    "last_guid": "https://twitter.com/foxnewspolitics/status/2130650686388150351",
+    "last_guid": "https://twitter.com/foxnewspolitics/status/2130676847193264631",
     "seen": [
-      "https://twitter.com/foxnewspolitics/status/2128185776261546415",
       "https://twitter.com/foxnewspolitics/status/2128193566782693538",
       "https://twitter.com/foxnewspolitics/status/2128197089897422980",
       "https://twitter.com/foxnewspolitics/status/2128203139862122578",
@@ -1053,14 +1052,14 @@
       "https://twitter.com/foxnewspolitics/status/2130603886478266374",
       "https://twitter.com/foxnewspolitics/status/2130619084039704828",
       "https://twitter.com/foxnewspolitics/status/2130619128281235660",
-      "https://twitter.com/foxnewspolitics/status/2130650686388150351"
+      "https://twitter.com/foxnewspolitics/status/2130650686388150351",
+      "https://twitter.com/foxnewspolitics/status/2130676847193264631"
     ]
   },
   "The New York Times": {
     "username": "nytimes",
-    "last_guid": "https://twitter.com/nytimes/status/2130516053121999219",
+    "last_guid": "https://twitter.com/nytimes/status/2130677607775490525",
     "seen": [
-      "https://twitter.com/nytimes/status/2128596501613928815",
       "https://twitter.com/nytimes/status/2128596386975478169",
       "https://twitter.com/nytimes/status/2128600080122827042",
       "https://twitter.com/nytimes/status/2128604055886852431",
@@ -1159,7 +1158,8 @@
       "https://twitter.com/nytimes/status/2130483084822999460",
       "https://twitter.com/nytimes/status/2130497688030363657",
       "https://twitter.com/nytimes/status/2130505246690377800",
-      "https://twitter.com/nytimes/status/2130516053121999219"
+      "https://twitter.com/nytimes/status/2130516053121999219",
+      "https://twitter.com/nytimes/status/2130677607775490525"
     ]
   },
   "TankerTrackers": {
@@ -1328,9 +1328,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2130674497090986000",
+    "last_guid": "https://twitter.com/clashreport/status/2130678954230960335",
     "seen": [
-      "https://twitter.com/clashreport/status/2130545424549220381",
       "https://twitter.com/clashreport/status/2130547426016538689",
       "https://twitter.com/clashreport/status/2130549795618193706",
       "https://twitter.com/clashreport/status/2130550040485925115",
@@ -1429,7 +1428,8 @@
       "https://twitter.com/clashreport/status/2130669480854351896",
       "https://twitter.com/clashreport/status/2130669874900787565",
       "https://twitter.com/clashreport/status/2130674003740405926",
-      "https://twitter.com/clashreport/status/2130674497090986000"
+      "https://twitter.com/clashreport/status/2130674497090986000",
+      "https://twitter.com/clashreport/status/2130678954230960335"
     ]
   }
 }
