@@ -213,11 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2131436415670223239",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2131437955214618953",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2131092822506016979",
-      "https://twitter.com/SkyNewsArabia_B/status/2131093100286419359",
-      "https://twitter.com/SkyNewsArabia_B/status/2131094361064751367",
       "https://twitter.com/SkyNewsArabia_B/status/2131095875233743043",
       "https://twitter.com/SkyNewsArabia_B/status/2131096858084974990",
       "https://twitter.com/SkyNewsArabia_B/status/2131100417694318603",
@@ -314,15 +311,16 @@
       "https://twitter.com/SkyNewsArabia_B/status/2131435533746475430",
       "https://twitter.com/SkyNewsArabia_B/status/2131435835740586059",
       "https://twitter.com/SkyNewsArabia_B/status/2131436113239887901",
-      "https://twitter.com/SkyNewsArabia_B/status/2131436415670223239"
+      "https://twitter.com/SkyNewsArabia_B/status/2131436415670223239",
+      "https://twitter.com/SkyNewsArabia_B/status/2131436870697640278",
+      "https://twitter.com/SkyNewsArabia_B/status/2131437147068743764",
+      "https://twitter.com/SkyNewsArabia_B/status/2131437955214618953"
     ]
   },
   "Shin": {
     "username": "hey_itsmyturn",
-    "last_guid": "https://twitter.com/hey_itsmyturn/status/2131433195128209881",
+    "last_guid": "https://twitter.com/hey_itsmyturn/status/2131438823775101238",
     "seen": [
-      "https://twitter.com/hey_itsmyturn/status/2130773244089184511",
-      "https://twitter.com/hey_itsmyturn/status/2130814588413165648",
       "https://twitter.com/hey_itsmyturn/status/2130895534705594617",
       "https://twitter.com/hey_itsmyturn/status/2130910482840097191",
       "https://twitter.com/hey_itsmyturn/status/2130915327449952383",
@@ -420,7 +418,9 @@
       "https://twitter.com/hey_itsmyturn/status/2131423560514032096",
       "https://twitter.com/hey_itsmyturn/status/2131424799263985795",
       "https://twitter.com/hey_itsmyturn/status/2131426316578664869",
-      "https://twitter.com/hey_itsmyturn/status/2131433195128209881"
+      "https://twitter.com/hey_itsmyturn/status/2131433195128209881",
+      "https://twitter.com/hey_itsmyturn/status/2131438689926430962",
+      "https://twitter.com/hey_itsmyturn/status/2131438823775101238"
     ]
   },
   "NetBlocks": {
@@ -899,7 +899,7 @@
   },
   "NBC": {
     "username": "BreakingNews",
-    "last_guid": "https://twitter.com/BreakingNews/status/2131141307892433271",
+    "last_guid": "https://twitter.com/BreakingNews/status/2131435229227168195",
     "seen": [
       "https://twitter.com/BreakingNews/status/2116719089024434285",
       "https://twitter.com/BreakingNews/status/2116646972975202765",
@@ -950,7 +950,8 @@
       "https://twitter.com/BreakingNews/status/2129074668103512492",
       "https://twitter.com/BreakingNews/status/2129297188131893526",
       "https://twitter.com/BreakingNews/status/2129353278152470786",
-      "https://twitter.com/BreakingNews/status/2131141307892433271"
+      "https://twitter.com/BreakingNews/status/2131141307892433271",
+      "https://twitter.com/BreakingNews/status/2131435229227168195"
     ]
   },
   "FOX": {
