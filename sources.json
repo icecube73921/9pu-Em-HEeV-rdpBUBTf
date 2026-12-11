@@ -213,11 +213,8 @@
   },
   "Sky News": {
     "username": "SkyNewsArabia_B",
-    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2131396251484827900",
+    "last_guid": "https://twitter.com/SkyNewsArabia_B/status/2131399455668879560",
     "seen": [
-      "https://twitter.com/SkyNewsArabia_B/status/2131088608421617757",
-      "https://twitter.com/SkyNewsArabia_B/status/2131088886785064973",
-      "https://twitter.com/SkyNewsArabia_B/status/2131089264872235332",
       "https://twitter.com/SkyNewsArabia_B/status/2131089517033722127",
       "https://twitter.com/SkyNewsArabia_B/status/2131089820118368664",
       "https://twitter.com/SkyNewsArabia_B/status/2131090072510533652",
@@ -314,7 +311,10 @@
       "https://twitter.com/SkyNewsArabia_B/status/2131388278205186548",
       "https://twitter.com/SkyNewsArabia_B/status/2131391305091887376",
       "https://twitter.com/SkyNewsArabia_B/status/2131395898974589126",
-      "https://twitter.com/SkyNewsArabia_B/status/2131396251484827900"
+      "https://twitter.com/SkyNewsArabia_B/status/2131396251484827900",
+      "https://twitter.com/SkyNewsArabia_B/status/2131399380737630267",
+      "https://twitter.com/SkyNewsArabia_B/status/2131399430561743295",
+      "https://twitter.com/SkyNewsArabia_B/status/2131399455668879560"
     ]
   },
   "Shin": {
@@ -1332,11 +1332,8 @@
   },
   "Clash Report": {
     "username": "clashreport",
-    "last_guid": "https://twitter.com/clashreport/status/2131397385741828350",
+    "last_guid": "https://twitter.com/clashreport/status/2131401210540503493",
     "seen": [
-      "https://twitter.com/clashreport/status/2131165163956904408",
-      "https://twitter.com/clashreport/status/2131165373613363338",
-      "https://twitter.com/clashreport/status/2131166260788654476",
       "https://twitter.com/clashreport/status/2131166968153559493",
       "https://twitter.com/clashreport/status/2131167470555898076",
       "https://twitter.com/clashreport/status/2131167973683413393",
@@ -1433,7 +1430,10 @@
       "https://twitter.com/clashreport/status/2131394106014232860",
       "https://twitter.com/clashreport/status/2131395555494416455",
       "https://twitter.com/clashreport/status/2131395816073888070",
-      "https://twitter.com/clashreport/status/2131397385741828350"
+      "https://twitter.com/clashreport/status/2131397385741828350",
+      "https://twitter.com/clashreport/status/2131399868694356098",
+      "https://twitter.com/clashreport/status/2131400529083576502",
+      "https://twitter.com/clashreport/status/2131401210540503493"
     ]
   }
 }
