@@ -10,7 +10,6 @@ Open Source Intel = Osint613
 Channel 14 = c14english
 MiddleEast24 = MiddleEast_24
 NBC = BreakingNews
-FOX = FoxNewsPolitics
 The New York Times = nytimes
 TankerTrackers = TankerTrackers
 Al Jazeera = AJENews
